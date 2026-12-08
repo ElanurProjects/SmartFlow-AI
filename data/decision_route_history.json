@@ -1,0 +1,14 @@
+[
+  {
+    "time": "2026-12-02T01:25:27",
+    "start": "A",
+    "target": "E",
+    "route": "A -> C -> E",
+    "roads": [
+      "R2",
+      "R7"
+    ],
+    "cost": 14.11,
+    "status": "SUCCESS"
+  }
+]

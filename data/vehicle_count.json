@@ -1,0 +1,19 @@
+{
+    "road": "R1",
+    "timestamp": "2026-12-02T10:13:49.258997+00:00",
+    "source": "LIVE_CAMERA",
+    "source_path": "0",
+    "method": "YOLOv8 + ByteTrack",
+    "measurement_type": "LINE_CROSSING_COUNT",
+    "total_counted": 0,
+    "vehicle_counts": {
+        "Car": 0,
+        "Motorcycle": 0,
+        "Bus": 0,
+        "Truck": 0
+    },
+    "elapsed_seconds": 11,
+    "vehicles_per_minute": 0.0,
+    "frame_count": 44,
+    "status": "STOPPED"
+}

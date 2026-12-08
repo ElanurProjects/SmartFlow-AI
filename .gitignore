@@ -1,0 +1,13 @@
+﻿.env
+**/.env
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.coverage
+*.exe
+*.pyc
+*.pyo
+yolov8n.pt
+
+proje_kodlari.txt
+**/proje_kodlari.txt

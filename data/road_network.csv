@@ -1,0 +1,8 @@
+start,end,distance,road_id
+A,B,5,R1
+A,C,8,R3
+B,C,3,R2
+B,D,7,R4
+C,D,4,R5
+C,E,6,R6
+D,E,3,R2

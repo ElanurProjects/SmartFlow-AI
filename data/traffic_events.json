@@ -1,0 +1,232 @@
+[
+    {
+        "event_id": "R1_HIGH_TRAFFIC_2026-12-02T00:57:14.189532+03:00",
+        "road": "R1",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T00:57:14.189532+03:00"
+    },
+    {
+        "event_id": "R3_CRITICAL_TRAFFIC_2026-12-02T00:57:14.189532+03:00",
+        "road": "R3",
+        "event_type": "CRITICAL_TRAFFIC",
+        "severity": "CRITICAL",
+        "description": "Yolda kritik trafik durumu tespit edildi.",
+        "recommended_action": "Alternatif rota ve trafik mudahalesini degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T00:57:14.189532+03:00"
+    },
+    {
+        "event_id": "R5_HIGH_TRAFFIC_2026-12-02T00:57:14.189532+03:00",
+        "road": "R5",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T00:57:14.189532+03:00"
+    },
+    {
+        "event_id": "R7_HIGH_TRAFFIC_2026-12-02T00:57:14.189532+03:00",
+        "road": "R7",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T00:57:14.189532+03:00"
+    },
+    {
+        "event_id": "R2_HIGH_TRAFFIC_2026-12-02T11:49:31.930932+03:00",
+        "road": "R2",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R4_HIGH_TRAFFIC_2026-12-02T11:49:31.930932+03:00",
+        "road": "R4",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R4_SUDDEN_SPEED_DROP_2026-12-02T11:49:31.930932+03:00",
+        "road": "R4",
+        "event_type": "SUDDEN_SPEED_DROP",
+        "severity": "HIGH",
+        "description": "Ortalama hiz onceki olcume gore yuzde 50'den fazla dustu.",
+        "recommended_action": "Olası kaza veya trafik engeli icin kontrol yap.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R4_SUDDEN_TRAFFIC_INCREASE_2026-12-02T11:49:31.930932+03:00",
+        "road": "R4",
+        "event_type": "SUDDEN_TRAFFIC_INCREASE",
+        "severity": "HIGH",
+        "description": "Tahmini arac sayisi onceki olcume gore yuzde 50 artti.",
+        "recommended_action": "Yogunluk artisini incele ve alternatif rota degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R5_CRITICAL_TRAFFIC_2026-12-02T11:49:31.930932+03:00",
+        "road": "R5",
+        "event_type": "CRITICAL_TRAFFIC",
+        "severity": "CRITICAL",
+        "description": "Yolda kritik trafik durumu tespit edildi.",
+        "recommended_action": "Alternatif rota ve trafik mudahalesini degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R6_HIGH_TRAFFIC_2026-12-02T11:49:31.930932+03:00",
+        "road": "R6",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R7_CRITICAL_TRAFFIC_2026-12-02T11:49:31.930932+03:00",
+        "road": "R7",
+        "event_type": "CRITICAL_TRAFFIC",
+        "severity": "CRITICAL",
+        "description": "Yolda kritik trafik durumu tespit edildi.",
+        "recommended_action": "Alternatif rota ve trafik mudahalesini degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:49:31.930932+03:00"
+    },
+    {
+        "event_id": "R4_HIGH_TRAFFIC_RISK_2026-12-02T11:50:31.314212+03:00",
+        "road": "R4",
+        "event_type": "HIGH_TRAFFIC_RISK",
+        "severity": "CRITICAL",
+        "description": "TomTom trafik risk puani 77.17/100.",
+        "recommended_action": "Yol durumunu incele ve alternatif rota hesapla.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T11:50:31.314212+03:00"
+    },
+    {
+        "event_id": "R1_CRITICAL_TRAFFIC_2026-12-02T12:00:24.667551+03:00",
+        "road": "R1",
+        "event_type": "CRITICAL_TRAFFIC",
+        "severity": "CRITICAL",
+        "description": "Yolda kritik trafik durumu tespit edildi.",
+        "recommended_action": "Alternatif rota ve trafik mudahalesini degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T12:00:24.667551+03:00"
+    },
+    {
+        "event_id": "R3_SUDDEN_SPEED_DROP_2026-12-02T12:37:33.095176+03:00",
+        "road": "R3",
+        "event_type": "SUDDEN_SPEED_DROP",
+        "severity": "HIGH",
+        "description": "Ortalama hiz onceki olcume gore yuzde 50'den fazla dustu.",
+        "recommended_action": "Olası kaza veya trafik engeli icin kontrol yap.",
+        "source": "SIMULATED",
+        "timestamp": "2026-12-02T12:37:33.095176+03:00"
+    },
+    {
+        "event_id": "R5_SUDDEN_SPEED_DROP_2026-12-02T12:38:32.888833+03:00",
+        "road": "R5",
+        "event_type": "SUDDEN_SPEED_DROP",
+        "severity": "HIGH",
+        "description": "Ortalama hiz onceki olcume gore yuzde 50'den fazla dustu.",
+        "recommended_action": "Olası kaza veya trafik engeli icin kontrol yap.",
+        "source": "SIMULATED",
+        "timestamp": "2026-12-02T12:38:32.888833+03:00"
+    },
+    {
+        "event_id": "R3_HIGH_TRAFFIC_2026-12-02T12:39:33.165991+03:00",
+        "road": "R3",
+        "event_type": "HIGH_TRAFFIC",
+        "severity": "HIGH",
+        "description": "Yuksek trafik yogunlugu tespit edildi.",
+        "recommended_action": "Alternatif guzergah oner.",
+        "source": "SIMULATED",
+        "timestamp": "2026-12-02T12:39:33.165991+03:00"
+    },
+    {
+        "event_id": "R6_SUDDEN_TRAFFIC_INCREASE_2026-12-02T12:39:36.551276+03:00",
+        "road": "R6",
+        "event_type": "SUDDEN_TRAFFIC_INCREASE",
+        "severity": "HIGH",
+        "description": "Tahmini arac sayisi onceki olcume gore yuzde 50 artti.",
+        "recommended_action": "Yogunluk artisini incele ve alternatif rota degerlendir.",
+        "source": "SIMULATED",
+        "timestamp": "2026-12-02T12:39:36.551276+03:00"
+    },
+    {
+        "event_id": "R7_SUDDEN_SPEED_DROP_2026-12-02T12:39:36.551276+03:00",
+        "road": "R7",
+        "event_type": "SUDDEN_SPEED_DROP",
+        "severity": "HIGH",
+        "description": "Ortalama hiz onceki olcume gore yuzde 50'den fazla dustu.",
+        "recommended_action": "Olası kaza veya trafik engeli icin kontrol yap.",
+        "source": "SIMULATED",
+        "timestamp": "2026-12-02T12:39:36.551276+03:00"
+    },
+    {
+        "event_id": "R1_SUDDEN_SPEED_DROP_2026-12-02T12:40:35.013806+03:00",
+        "road": "R1",
+        "event_type": "SUDDEN_SPEED_DROP",
+        "severity": "HIGH",
+        "description": "Ortalama hiz onceki olcume gore yuzde 50'den fazla dustu.",
+        "recommended_action": "Olası kaza veya trafik engeli icin kontrol yap.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T12:40:35.013806+03:00"
+    },
+    {
+        "event_id": "R2_SUDDEN_SPEED_DROP_2026-12-02T12:40:35.013806+03:00",
+        "road": "R2",
+        "event_type": "SUDDEN_SPEED_DROP",
+        "severity": "HIGH",
+        "description": "Ortalama hiz onceki olcume gore yuzde 50'den fazla dustu.",
+        "recommended_action": "Olası kaza veya trafik engeli icin kontrol yap.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T12:40:35.013806+03:00"
+    },
+    {
+        "event_id": "R2_SUDDEN_TRAFFIC_INCREASE_2026-12-02T12:40:35.013806+03:00",
+        "road": "R2",
+        "event_type": "SUDDEN_TRAFFIC_INCREASE",
+        "severity": "HIGH",
+        "description": "Tahmini arac sayisi onceki olcume gore yuzde 50 artti.",
+        "recommended_action": "Yogunluk artisini incele ve alternatif rota degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T12:40:35.013806+03:00"
+    },
+    {
+        "event_id": "R7_SUDDEN_TRAFFIC_INCREASE_2026-12-02T12:40:35.013806+03:00",
+        "road": "R7",
+        "event_type": "SUDDEN_TRAFFIC_INCREASE",
+        "severity": "HIGH",
+        "description": "Tahmini arac sayisi onceki olcume gore yuzde 50 artti.",
+        "recommended_action": "Yogunluk artisini incele ve alternatif rota degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T12:40:35.013806+03:00"
+    },
+    {
+        "event_id": "R4_CRITICAL_TRAFFIC_2026-12-02T12:43:34.521618+03:00",
+        "road": "R4",
+        "event_type": "CRITICAL_TRAFFIC",
+        "severity": "CRITICAL",
+        "description": "Yolda kritik trafik durumu tespit edildi.",
+        "recommended_action": "Alternatif rota ve trafik mudahalesini degerlendir.",
+        "source": "TOMTOM_REAL",
+        "timestamp": "2026-12-02T12:43:34.521618+03:00"
+    }
+]

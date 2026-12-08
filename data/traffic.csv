@@ -1,0 +1,7 @@
+road_id,density,vehicle_count,average_speed
+R1,LOW,120,65
+R2,MEDIUM,250,40
+R3,HIGH,480,15
+R4,LOW,90,70
+R5,HIGH,520,10
+R6,MEDIUM,300,35

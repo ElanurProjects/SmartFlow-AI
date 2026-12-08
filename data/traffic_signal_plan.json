@@ -1,0 +1,58 @@
+{
+    "system": "SMARTFLOW AI TRAFFIC SIGNAL OPTIMIZER",
+    "mode": "SIMULATION_ONLY",
+    "cycle_seconds": 120,
+    "physical_signal_control": false,
+    "created_at": "2026-12-03T19:53:10.762556+00:00",
+    "roads": {
+        "R1": {
+            "density": 33.81,
+            "traffic_status": "ORTA",
+            "green_seconds": 30.2,
+            "yellow_seconds": 3,
+            "priority": 33.81
+        },
+        "R2": {
+            "density": 45.99,
+            "traffic_status": "ORTA",
+            "green_seconds": 35.7,
+            "yellow_seconds": 3,
+            "priority": 45.99
+        },
+        "R3": {
+            "density": 64.2,
+            "traffic_status": "YUKSEK",
+            "green_seconds": 43.9,
+            "yellow_seconds": 3,
+            "priority": 64.2
+        },
+        "R4": {
+            "density": 39.63,
+            "traffic_status": "ORTA",
+            "green_seconds": 32.8,
+            "yellow_seconds": 3,
+            "priority": 39.63
+        },
+        "R5": {
+            "density": 62.72,
+            "traffic_status": "YUKSEK",
+            "green_seconds": 43.2,
+            "yellow_seconds": 3,
+            "priority": 62.72
+        },
+        "R6": {
+            "density": 39.34,
+            "traffic_status": "ORTA",
+            "green_seconds": 32.7,
+            "yellow_seconds": 3,
+            "priority": 39.34
+        },
+        "R7": {
+            "density": 61.99,
+            "traffic_status": "YUKSEK",
+            "green_seconds": 42.9,
+            "yellow_seconds": 3,
+            "priority": 61.99
+        }
+    }
+}

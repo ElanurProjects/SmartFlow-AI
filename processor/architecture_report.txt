@@ -1,0 +1,82 @@
+==================================================
+                 SMARTFLOW AI
+       AKILLI TRAFIK YONETIM SISTEMI
+==================================================
+
+1. PROJE AMACI
+
+SmartFlow AI, trafik yoğunluğunu yapay zekâ
+yöntemleriyle tahmin eden ve en uygun rotayı
+belirleyen akıllı trafik yönetim sistemidir.
+
+2. SISTEM MIMARISI
+
+Sistem 4 temel katmandan oluşur:
+
+- Veri Katmanı: Trafik verilerinin saklanması.
+- Yapay Zekâ Katmanı: Trafik riskinin tahmini.
+- Algoritma Katmanı: Rota optimizasyonu.
+- Donanım Katmanı: MIPS Assembly işlem modeli.
+
+3. YAPAY ZEKÂ
+
+Python ve Random Forest algoritması kullanılarak
+trafik yoğunluğu tahmin edilir.
+
+Modelin girdileri:
+- Araç sayısı
+- Ortalama hız
+- Zaman bilgisi
+
+Modelin çıktısı:
+- Tahmini trafik riski (0-100)
+
+4. VERİ YAPILARI
+
+C++ ile aşağıdaki yapılar kullanılır:
+
+- Graph (Graf)
+- Adjacency List (Komşuluk Listesi)
+- Priority Queue (Öncelik Kuyruğu)
+- Heap
+- Sorting Algorithms
+
+5. ROTA OPTİMİZASYONU
+
+Dijkstra algoritması ile en düşük maliyetli
+rota hesaplanır.
+
+Alternatif rota sistemi ile birden fazla
+güzergâh değerlendirilir.
+
+6. İŞLEMCİ MİMARİSİ
+
+MIPS Assembly kullanılarak trafik risk
+hesaplama işlemi gerçekleştirilir.
+
+İşlem adımları:
+- Giriş verilerinin alınması
+- Aritmetik işlemler
+- Risk değerinin hesaplanması
+- Karşılaştırma işlemleri
+- Sonucun ekrana yazdırılması
+
+7. SİSTEM ÇIKTILARI
+
+- Trafik yoğunluğu tahmini
+- Trafik risk analizi
+- En uygun rota
+- Alternatif rotalar
+- Trafik senaryo simülasyonu
+- Akıllı karar desteği
+
+8. GELİŞTİRME HEDEFLERİ
+
+- Gerçek zamanlı trafik verisi entegrasyonu
+- Daha büyük veri setleriyle model eğitimi
+- Donanım seviyesinde optimizasyon
+- Gelişmiş rota planlama
+
+==================================================
+SMARTFLOW AI
+==================================================

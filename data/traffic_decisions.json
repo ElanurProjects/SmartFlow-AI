@@ -1,0 +1,32 @@
+[
+    {
+        "road": "R3",
+        "vehicle_count": 10,
+        "average_speed": 20.0,
+        "hour": 5,
+        "predicted_density": 14.9,
+        "traffic_status": "DUSUK",
+        "anomaly_detected": true,
+        "decision": "NORMAL TRAFIK",
+        "priority": "KONTROL",
+        "recommended_action": "MEVCUT ROTA KULLANILABILIR - ANOMALI VERISI INCELENMELI",
+        "traffic_signal_recommendation": "NORMAL CALISMA",
+        "monitoring_level": "NORMAL",
+        "timestamp": "2026-12-01T21:43:57.625320+00:00"
+    },
+    {
+        "road": "R3",
+        "vehicle_count": 5,
+        "average_speed": 10.0,
+        "hour": 5,
+        "predicted_density": 18.12,
+        "traffic_status": "DUSUK",
+        "anomaly_detected": true,
+        "decision": "NORMAL TRAFIK",
+        "priority": "KONTROL",
+        "recommended_action": "MEVCUT ROTA KULLANILABILIR - ANOMALI VERISI INCELENMELI",
+        "traffic_signal_recommendation": "NORMAL CALISMA",
+        "monitoring_level": "NORMAL",
+        "timestamp": "2026-12-03T19:51:40.705036+00:00"
+    }
+]
